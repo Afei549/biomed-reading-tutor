@@ -1,0 +1,4 @@
+interface:
+  display_name: "医学文献带读"
+  short_description: "逐节精读生物医学论文，讲透关键机制，整理简明笔记并接续学习"
+  default_prompt: "用 $biomed-reading-tutor 带我精读这篇医学文献，先看全篇结构和预计用时，再讲第一节。"
